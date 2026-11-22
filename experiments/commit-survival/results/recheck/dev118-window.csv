@@ -1,0 +1,41 @@
+index,sha,date,java_util,build,removed_files,passed,failed,not_compiled,other,subject
+104,7aa99eaf,2025-04-30,3.3.1,ok,16,276,0,0,0,"updated readme.md, pom.xml, and changelog.md"
+105,f05d3c6d,2025-05-04,3.3.1,ok,16,276,0,0,0,Simplified pom.xml
+106,26d54071,2025-05-26,3.3.2,ok,16,276,0,0,0,updated to depend on java-util 3.3.2
+110,9f5fc174,2025-06-17,3.3.3,ok,16,276,0,0,0,added CODE_REVIEW.md and agents.md
+112,3194c3d8,2025-06-17,3.3.3,ok,16,276,0,0,0,updated agents.md
+113,c7c77a13,2025-06-18,3.3.3,ok,16,276,0,0,0,f
+115,d7d1310c,2025-06-18,3.3.3,ok,16,276,0,0,0,Merge pull request #313 from jdereg/codex/fix-test-failures-in-json-io
+117,d52b8185,2025-06-18,3.3.3,ok,16,276,0,0,0,Merge pull request #315 from jdereg/codex/investigate-jsonobject-type-
+119,9c5cef3f,2025-06-18,3.3.3,ok,16,87,189,0,0,Merge pull request #317 from jdereg/codex/fix-type-resolution-in-jsono
+120,3266953f,2025-06-18,3.3.3,ok,16,276,0,0,0,Merge pull request #318 from jdereg/codex/fix-root-cause-of-174-test-e
+121,431bcf30,2025-06-18,3.3.3,ok,16,276,0,0,0,Merge pull request #319 from jdereg/codex/fix-pom.xml-plugin-version-w
+122,62d449d3,2025-06-18,3.3.3,ok,16,276,0,0,0,Merge pull request #320 from jdereg/codex/investigate-issues-with-lazy
+123,6936c1c6,2025-06-18,3.3.3,ok,16,276,0,0,0,Merge pull request #321 from jdereg/codex/use-systemutilities.isjavave
+127,41e77e0e,2025-06-18,3.3.3,ok,16,276,0,0,0,Merge pull request #325 from jdereg/codex/add-junit-tests-for-namedmet
+128,7011c115,2025-06-18,3.3.3,ok,16,276,0,0,0,Merge pull request #326 from jdereg/codex/update-recordfactory-with-re
+129,2b12407e,2025-06-18,3.3.3,ok,16,276,0,0,0,"commented out JDK9 code, and removed redundant code that was setting a"
+133,243e16fb,2025-06-18,3.3.3,ok,16,276,0,0,0,Merge pull request #330 from jdereg/codex/fix-test-failure-with-varhan
+134,9f817ca3,2025-06-18,3.3.3,ok,16,276,0,0,0,Merge pull request #331 from jdereg/codex/fix-injector-injectwithvarha
+139,ce324c08,2025-06-18,3.3.3,ok,16,276,0,0,0,fixes
+140,0514ea18,2025-06-18,3.3.3,ok,16,276,0,0,0,fixes
+142,07ed30b9,2025-06-18,3.3.3,ok,16,276,0,0,0,Merge pull request #339 from jdereg/codex/fix-test-failure-for-getuniq
+143,3fd63a11,2025-06-18,3.3.3,ok,16,276,0,0,0,Merge pull request #340 from jdereg/codex/fix-test-for-injectorgetuniq
+151,5c743a66,2025-06-18,3.3.3,ok,16,276,0,0,0,Merge pull request #348 from jdereg/codex/fix-failing-testmutationmeth
+152,d77676cc,2025-06-18,3.3.3,ok,16,276,0,0,0,Merge pull request #349 from jdereg/codex/fix-failing-testviewsets-ass
+153,a0fd99a3,2025-06-18,3.3.3,ok,16,276,0,0,0,Merge pull request #350 from jdereg/codex/fix-testsortedsetconstructor
+154,0812ec45,2025-06-18,3.3.3,ok,16,276,0,0,0,Merge pull request #351 from jdereg/codex/fix-testcollectionconstructo
+155,10804a7c,2025-06-18,3.3.3,ok,16,276,0,0,0,Merge pull request #352 from jdereg/codex/fix-failing-test-for-mutatio
+181,8ac90b73,2025-06-19,3.3.3,ok,16,276,0,0,0,Merge pull request #377 from jdereg/codex/fix-testwriteenumsasstring-f
+186,d887be08,2025-06-19,3.3.3,ok,16,276,0,0,0,fixesfixes
+187,baa51231,2025-06-19,3.3.3,ok,16,276,0,0,0,Merge pull request #382 from jdereg/codex/fix-enum-aliasing-and-coerci
+193,35ab84f1,2025-06-19,3.3.3,ok,16,276,0,0,0,Merge pull request #387 from jdereg/codex/fix-enum-round-trip-test-fai
+196,22143025,2025-06-19,3.3.3,ok,16,276,0,0,0,Merge pull request #389 from jdereg/codex/fix-classcastexception-in-te
+198,a8d6b821,2025-06-19,3.4.0,ok,16,276,0,0,0,updated pom.xml and README.md
+203,fa972d51,2025-06-19,3.4.0,ok,16,276,0,0,0,Merge pull request #393 from jdereg/codex/fix-test-for-primitive-array
+205,22bf24c6,2025-06-19,3.4.0,ok,16,276,0,0,0,comment fix
+215,dff332f8,2025-06-19,3.4.0,ok,16,276,0,0,0,Merge pull request #403 from jdereg/codex/fix-failing-testenumsetbranc
+219,388a9aa5,2025-06-19,3.4.0,ok,16,276,0,0,0,Merge pull request #407 from jdereg/codex/add-javadoc-to-bytearraywrit
+220,b669f44b,2025-06-19,3.4.0,ok,16,276,0,0,0,Merge pull request #408 from jdereg/codex/add-javadoc-comment-to-zonei
+222,43c09f6b,2025-06-19,3.4.0,ok,16,276,0,0,0,remove unused code.
+225,d4df75b4,2025-06-19,3.4.0,ok,16,276,0,0,0,updated agents.md

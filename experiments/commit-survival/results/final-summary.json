@@ -1,0 +1,1315 @@
+{
+  "environment_reruns": {
+    "dev": 0,
+    "ktester": 0,
+    "ouedraogo": 0
+  },
+  "environment_rerun_unit": "method attempts; derived groups inherit their source observations",
+  "status": "completed-with-unavailable-measurements",
+  "finished": "2026-11-21T21:58:55.608064+00:00",
+  "denominators": {
+    "dev": 1015,
+    "ktester": 2105,
+    "ouedraogo": 1114
+  },
+  "final_survivors": {
+    "dev": 434,
+    "ktester": 1454,
+    "ouedraogo": 727
+  },
+  "model_rounds": {
+    "ktester": {
+      "config_hash": "ee51d859cada55c68bba25f2b816a333d7e5e6e57b2b31bfefe6c6640233a395",
+      "rounds": [
+        {
+          "round": 1,
+          "directory": "round1",
+          "funnel": {
+            "group": "ktester",
+            "round": "round1",
+            "files": 367,
+            "compiled": 311,
+            "methods": 3372,
+            "stable_runs": 1,
+            "stable_passed": 2132,
+            "duplicates": 21,
+            "kept_this_round": 2111,
+            "total_kept": 2111,
+            "developer_denominator": 1030,
+            "ratio_to_dev": 2.049514563106796,
+            "per_prompt": {
+              "KTester": {
+                "files": 367,
+                "compiled": 311,
+                "methods": 3372,
+                "stable": 2132,
+                "duplicates": 21,
+                "kept": 2111
+              }
+            },
+            "post_process": {
+              "status": "completed",
+              "visited": 367,
+              "total": 367,
+              "skipped": 0,
+              "error": null
+            },
+            "dev_unmapped_excluded": 0,
+            "notes": []
+          },
+          "model_calls": 2538
+        }
+      ],
+      "stopped": "max-rounds"
+    },
+    "ouedraogo": {
+      "config_hash": "8980cb40184f4b4defd0a4e7d01913cd35aa5c8544820868ff1f30c9a8909eb8",
+      "rounds": [
+        {
+          "round": 1,
+          "directory": "round1",
+          "funnel": {
+            "group": "ouedraogo",
+            "round": "round1",
+            "files": 300,
+            "compiled": 148,
+            "methods": 3200,
+            "stable_runs": 1,
+            "stable_passed": 1171,
+            "duplicates": 57,
+            "kept_this_round": 1114,
+            "total_kept": 1114,
+            "developer_denominator": 1030,
+            "ratio_to_dev": 1.0815533980582523,
+            "per_prompt": {
+              "ZSL": {
+                "files": 60,
+                "compiled": 32,
+                "methods": 590,
+                "stable": 243,
+                "duplicates": 17,
+                "kept": 226
+              },
+              "FSL": {
+                "files": 60,
+                "compiled": 33,
+                "methods": 578,
+                "stable": 232,
+                "duplicates": 9,
+                "kept": 223
+              },
+              "CoT": {
+                "files": 60,
+                "compiled": 28,
+                "methods": 685,
+                "stable": 289,
+                "duplicates": 0,
+                "kept": 289
+              },
+              "ToT": {
+                "files": 60,
+                "compiled": 29,
+                "methods": 642,
+                "stable": 216,
+                "duplicates": 20,
+                "kept": 196
+              },
+              "GToT": {
+                "files": 60,
+                "compiled": 26,
+                "methods": 705,
+                "stable": 191,
+                "duplicates": 11,
+                "kept": 180
+              }
+            },
+            "dev_unmapped_excluded": 0,
+            "notes": []
+          },
+          "model_calls": 300,
+          "import_hints": true
+        }
+      ],
+      "stopped": "max-rounds"
+    }
+  },
+  "phase_seconds": {
+    "prepare": 1159.471,
+    "scope": 1.863,
+    "generate": 13676.32,
+    "screen": 423.527,
+    "control": 260.067,
+    "survive": 25391.484,
+    "cover": 258.138
+  },
+  "final_verification": {
+    "nonincreasing": true,
+    "raw_count_matches": true,
+    "missing_survival_records": 0,
+    "missing_coverage_records": 90
+  },
+  "survival_consistency": {
+    "nonincreasing": true,
+    "index_zero_equals_denominators": true,
+    "raw_records": 810,
+    "expected_raw_records": 810,
+    "raw_count_matches": true,
+    "missing_records": [],
+    "build_fail_indices": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      72,
+      74,
+      75,
+      76,
+      77,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      111,
+      136,
+      182,
+      183,
+      241,
+      248,
+      249,
+      250,
+      251
+    ],
+    "measured_raw_records": 810,
+    "derived_raw_records": 0,
+    "expected_measured_raw_records": 810,
+    "expected_derived_raw_records": 0,
+    "skipped_indices": [
+      4,
+      7,
+      20,
+      26,
+      41,
+      44,
+      52,
+      53,
+      54,
+      73,
+      81,
+      82,
+      83,
+      87,
+      89,
+      100,
+      101,
+      103,
+      107,
+      108,
+      109,
+      114,
+      116,
+      124,
+      125,
+      126,
+      130,
+      131,
+      132,
+      135,
+      137,
+      138,
+      141,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      184,
+      185,
+      188,
+      189,
+      190,
+      191,
+      192,
+      194,
+      195,
+      197,
+      199,
+      200,
+      201,
+      202,
+      204,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      216,
+      217,
+      218,
+      221,
+      223,
+      224,
+      226,
+      227,
+      228,
+      229,
+      230,
+      232,
+      237,
+      238,
+      239,
+      244,
+      246,
+      256,
+      258,
+      260,
+      262,
+      264,
+      266,
+      268,
+      273,
+      282,
+      284,
+      296,
+      297,
+      298,
+      300
+    ]
+  },
+  "coverage_consistency": {
+    "coverage_indices": 178,
+    "production_changes": 166,
+    "identical_executable_line_sets": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28,
+      39,
+      43,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      78,
+      79,
+      80,
+      84,
+      85,
+      86,
+      88,
+      96,
+      97,
+      98,
+      99,
+      102,
+      104,
+      105,
+      110,
+      112,
+      113,
+      115,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      127,
+      128,
+      129,
+      133,
+      134,
+      139,
+      140,
+      142,
+      143,
+      151,
+      152,
+      153,
+      154,
+      155,
+      181,
+      186,
+      187,
+      193,
+      196,
+      198,
+      203,
+      205,
+      215,
+      219,
+      220,
+      222,
+      225,
+      231,
+      233,
+      234,
+      235,
+      236,
+      240,
+      242,
+      243,
+      245,
+      247,
+      252,
+      253,
+      254,
+      255,
+      257,
+      259,
+      261,
+      263,
+      265,
+      267,
+      269,
+      270,
+      271,
+      272,
+      274,
+      275,
+      276,
+      277,
+      278,
+      279,
+      280,
+      281,
+      283,
+      285,
+      286,
+      287,
+      288,
+      289,
+      290,
+      291,
+      292,
+      293,
+      294,
+      295,
+      299
+    ],
+    "missing": [
+      {
+        "index": 29,
+        "group": "dev"
+      },
+      {
+        "index": 29,
+        "group": "ktester"
+      },
+      {
+        "index": 29,
+        "group": "ouedraogo"
+      },
+      {
+        "index": 30,
+        "group": "dev"
+      },
+      {
+        "index": 30,
+        "group": "ktester"
+      },
+      {
+        "index": 30,
+        "group": "ouedraogo"
+      },
+      {
+        "index": 31,
+        "group": "dev"
+      },
+      {
+        "index": 31,
+        "group": "ktester"
+      },
+      {
+        "index": 31,
+        "group": "ouedraogo"
+      },
+      {
+        "index": 32,
+        "group": "dev"
+      },
+      {
+        "index": 32,
+        "group": "ktester"
+      },
+      {
+        "index": 32,
+        "group": "ouedraogo"
+      },
+      {
+        "index": 33,
+        "group": "dev"
+      },
+      {
+        "index": 33,
+        "group": "ktester"
+      },
+      {
+        "index": 33,
+        "group": "ouedraogo"
+      },
+      {
+        "index": 34,
+        "group": "dev"
+      },
+      {
+        "index": 34,
+        "group": "ktester"
+      },
+      {
+        "index": 34,
+        "group": "ouedraogo"
+      },
+      {
+        "index": 35,
+        "group": "dev"
+      },
+      {
+        "index": 35,
+        "group": "ktester"
+      },
+      {
+        "index": 35,
+        "group": "ouedraogo"
+      },
+      {
+        "index": 36,
+        "group": "dev"
+      },
+      {
+        "index": 36,
+        "group": "ktester"
+      },
+      {
+        "index": 36,
+        "group": "ouedraogo"
+      },
+      {
+        "index": 37,
+        "group": "dev"
+      },
+      {
+        "index": 37,
+        "group": "ktester"
+      },
+      {
+        "index": 37,
+        "group": "ouedraogo"
+      },
+      {
+        "index": 38,
+        "group": "dev"
+      },
+      {
+        "index": 38,
+        "group": "ktester"
+      },
+      {
+        "index": 38,
+        "group": "ouedraogo"
+      },
+      {
+        "index": 72,
+        "group": "dev"
+      },
+      {
+        "index": 72,
+        "group": "ktester"
+      },
+      {
+        "index": 72,
+        "group": "ouedraogo"
+      },
+      {
+        "index": 74,
+        "group": "dev"
+      },
+      {
+        "index": 74,
+        "group": "ktester"
+      },
+      {
+        "index": 74,
+        "group": "ouedraogo"
+      },
+      {
+        "index": 75,
+        "group": "dev"
+      },
+      {
+        "index": 75,
+        "group": "ktester"
+      },
+      {
+        "index": 75,
+        "group": "ouedraogo"
+      },
+      {
+        "index": 76,
+        "group": "dev"
+      },
+      {
+        "index": 76,
+        "group": "ktester"
+      },
+      {
+        "index": 76,
+        "group": "ouedraogo"
+      },
+      {
+        "index": 77,
+        "group": "dev"
+      },
+      {
+        "index": 77,
+        "group": "ktester"
+      },
+      {
+        "index": 77,
+        "group": "ouedraogo"
+      },
+      {
+        "index": 90,
+        "group": "dev"
+      },
+      {
+        "index": 90,
+        "group": "ktester"
+      },
+      {
+        "index": 90,
+        "group": "ouedraogo"
+      },
+      {
+        "index": 91,
+        "group": "dev"
+      },
+      {
+        "index": 91,
+        "group": "ktester"
+      },
+      {
+        "index": 91,
+        "group": "ouedraogo"
+      },
+      {
+        "index": 92,
+        "group": "dev"
+      },
+      {
+        "index": 92,
+        "group": "ktester"
+      },
+      {
+        "index": 92,
+        "group": "ouedraogo"
+      },
+      {
+        "index": 93,
+        "group": "dev"
+      },
+      {
+        "index": 93,
+        "group": "ktester"
+      },
+      {
+        "index": 93,
+        "group": "ouedraogo"
+      },
+      {
+        "index": 94,
+        "group": "dev"
+      },
+      {
+        "index": 94,
+        "group": "ktester"
+      },
+      {
+        "index": 94,
+        "group": "ouedraogo"
+      },
+      {
+        "index": 95,
+        "group": "dev"
+      },
+      {
+        "index": 95,
+        "group": "ktester"
+      },
+      {
+        "index": 95,
+        "group": "ouedraogo"
+      },
+      {
+        "index": 111,
+        "group": "dev"
+      },
+      {
+        "index": 111,
+        "group": "ktester"
+      },
+      {
+        "index": 111,
+        "group": "ouedraogo"
+      },
+      {
+        "index": 136,
+        "group": "dev"
+      },
+      {
+        "index": 136,
+        "group": "ktester"
+      },
+      {
+        "index": 136,
+        "group": "ouedraogo"
+      },
+      {
+        "index": 182,
+        "group": "dev"
+      },
+      {
+        "index": 182,
+        "group": "ktester"
+      },
+      {
+        "index": 182,
+        "group": "ouedraogo"
+      },
+      {
+        "index": 183,
+        "group": "dev"
+      },
+      {
+        "index": 183,
+        "group": "ktester"
+      },
+      {
+        "index": 183,
+        "group": "ouedraogo"
+      },
+      {
+        "index": 241,
+        "group": "dev"
+      },
+      {
+        "index": 241,
+        "group": "ktester"
+      },
+      {
+        "index": 241,
+        "group": "ouedraogo"
+      },
+      {
+        "index": 248,
+        "group": "dev"
+      },
+      {
+        "index": 248,
+        "group": "ktester"
+      },
+      {
+        "index": 248,
+        "group": "ouedraogo"
+      },
+      {
+        "index": 249,
+        "group": "dev"
+      },
+      {
+        "index": 249,
+        "group": "ktester"
+      },
+      {
+        "index": 249,
+        "group": "ouedraogo"
+      },
+      {
+        "index": 250,
+        "group": "dev"
+      },
+      {
+        "index": 250,
+        "group": "ktester"
+      },
+      {
+        "index": 250,
+        "group": "ouedraogo"
+      },
+      {
+        "index": 251,
+        "group": "dev"
+      },
+      {
+        "index": 251,
+        "group": "ktester"
+      },
+      {
+        "index": 251,
+        "group": "ouedraogo"
+      }
+    ],
+    "zero_executable_change_commits": 14,
+    "unavailable_commits": 30,
+    "totals": {
+      "all": {
+        "executable": 4675,
+        "dev": 2478,
+        "ktester": 1641,
+        "ouedraogo": 1225,
+        "methods_lost_in_listed_commits": {
+          "dev": 580,
+          "ktester": 617,
+          "ouedraogo": 387
+        }
+      },
+      "scope": {
+        "executable": 3491,
+        "dev": 2011,
+        "ktester": 1487,
+        "ouedraogo": 1096,
+        "methods_lost_in_listed_commits": {
+          "dev": 567,
+          "ktester": 591,
+          "ouedraogo": 303
+        }
+      },
+      "other": {
+        "executable": 1184,
+        "dev": 467,
+        "ktester": 154,
+        "ouedraogo": 129,
+        "methods_lost_in_listed_commits": {
+          "dev": 175,
+          "ktester": 309,
+          "ouedraogo": 274
+        }
+      }
+    },
+    "baseline": {
+      "src/main/java/com/cedarsoftware/io/ArgumentHelper.java": {
+        "executable": 9,
+        "dev": 7,
+        "ktester": 8,
+        "ouedraogo": 8
+      },
+      "src/main/java/com/cedarsoftware/io/JsonIo.java": {
+        "executable": 198,
+        "dev": 46,
+        "ktester": 46,
+        "ouedraogo": 131
+      },
+      "src/main/java/com/cedarsoftware/io/JsonObject.java": {
+        "executable": 115,
+        "dev": 109,
+        "ktester": 102,
+        "ouedraogo": 110
+      },
+      "src/main/java/com/cedarsoftware/io/JsonParser.java": {
+        "executable": 305,
+        "dev": 287,
+        "ktester": 219,
+        "ouedraogo": 171
+      },
+      "src/main/java/com/cedarsoftware/io/JsonReader.java": {
+        "executable": 106,
+        "dev": 94,
+        "ktester": 67,
+        "ouedraogo": 48
+      },
+      "src/main/java/com/cedarsoftware/io/JsonValue.java": {
+        "executable": 44,
+        "dev": 38,
+        "ktester": 44,
+        "ouedraogo": 44
+      },
+      "src/main/java/com/cedarsoftware/io/JsonWriter.java": {
+        "executable": 808,
+        "dev": 765,
+        "ktester": 356,
+        "ouedraogo": 467
+      },
+      "src/main/java/com/cedarsoftware/io/MapResolver.java": {
+        "executable": 74,
+        "dev": 73,
+        "ktester": 40,
+        "ouedraogo": 0
+      },
+      "src/main/java/com/cedarsoftware/io/MetaUtils.java": {
+        "executable": 317,
+        "dev": 284,
+        "ktester": 299,
+        "ouedraogo": 205
+      },
+      "src/main/java/com/cedarsoftware/io/ObjectResolver.java": {
+        "executable": 328,
+        "dev": 300,
+        "ktester": 139,
+        "ouedraogo": 52
+      },
+      "src/main/java/com/cedarsoftware/io/Primitives.java": {
+        "executable": 21,
+        "dev": 21,
+        "ktester": 21,
+        "ouedraogo": 21
+      },
+      "src/main/java/com/cedarsoftware/io/ReadOptionsBuilder.java": {
+        "executable": 485,
+        "dev": 407,
+        "ktester": 404,
+        "ouedraogo": 294
+      },
+      "src/main/java/com/cedarsoftware/io/Resolver.java": {
+        "executable": 264,
+        "dev": 219,
+        "ktester": 165,
+        "ouedraogo": 115
+      },
+      "src/main/java/com/cedarsoftware/io/SealedSupplier.java": {
+        "executable": 5,
+        "dev": 5,
+        "ktester": 5,
+        "ouedraogo": 5
+      },
+      "src/main/java/com/cedarsoftware/io/Unsafe.java": {
+        "executable": 17,
+        "dev": 9,
+        "ktester": 15,
+        "ouedraogo": 0
+      },
+      "src/main/java/com/cedarsoftware/io/WriteOptionsBuilder.java": {
+        "executable": 391,
+        "dev": 345,
+        "ktester": 354,
+        "ouedraogo": 275
+      },
+      "src/main/java/com/cedarsoftware/io/factory/ArrayFactory.java": {
+        "executable": 35,
+        "dev": 33,
+        "ktester": 24,
+        "ouedraogo": 5
+      },
+      "src/main/java/com/cedarsoftware/io/factory/CharacterPrimArrayFactory.java": {
+        "executable": 14,
+        "dev": 13,
+        "ktester": 14,
+        "ouedraogo": 14
+      },
+      "src/main/java/com/cedarsoftware/io/factory/CollectionFactory.java": {
+        "executable": 16,
+        "dev": 12,
+        "ktester": 16,
+        "ouedraogo": 16
+      },
+      "src/main/java/com/cedarsoftware/io/factory/ConvertableFactory.java": {
+        "executable": 21,
+        "dev": 18,
+        "ktester": 16,
+        "ouedraogo": 3
+      },
+      "src/main/java/com/cedarsoftware/io/factory/EmptyEnumerationFactory.java": {
+        "executable": 2,
+        "dev": 2,
+        "ktester": 1,
+        "ouedraogo": 2
+      },
+      "src/main/java/com/cedarsoftware/io/factory/EmptyIteratorFactory.java": {
+        "executable": 2,
+        "dev": 2,
+        "ktester": 2,
+        "ouedraogo": 2
+      },
+      "src/main/java/com/cedarsoftware/io/factory/EmptyListFactory.java": {
+        "executable": 2,
+        "dev": 2,
+        "ktester": 2,
+        "ouedraogo": 2
+      },
+      "src/main/java/com/cedarsoftware/io/factory/EmptyListIteratorFactory.java": {
+        "executable": 2,
+        "dev": 2,
+        "ktester": 2,
+        "ouedraogo": 2
+      },
+      "src/main/java/com/cedarsoftware/io/factory/EmptyMapFactory.java": {
+        "executable": 2,
+        "dev": 2,
+        "ktester": 2,
+        "ouedraogo": 2
+      },
+      "src/main/java/com/cedarsoftware/io/factory/EmptyNavigableMapFactory.java": {
+        "executable": 2,
+        "dev": 2,
+        "ktester": 2,
+        "ouedraogo": 2
+      },
+      "src/main/java/com/cedarsoftware/io/factory/EmptyNavigableSetFactory.java": {
+        "executable": 2,
+        "dev": 2,
+        "ktester": 2,
+        "ouedraogo": 2
+      },
+      "src/main/java/com/cedarsoftware/io/factory/EmptySetFactory.java": {
+        "executable": 2,
+        "dev": 2,
+        "ktester": 2,
+        "ouedraogo": 2
+      },
+      "src/main/java/com/cedarsoftware/io/factory/EnumClassFactory.java": {
+        "executable": 14,
+        "dev": 12,
+        "ktester": 10,
+        "ouedraogo": 14
+      },
+      "src/main/java/com/cedarsoftware/io/factory/ImmutableListFactory.java": {
+        "executable": 2,
+        "dev": 2,
+        "ktester": 2,
+        "ouedraogo": 1
+      },
+      "src/main/java/com/cedarsoftware/io/factory/ImmutableSetFactory.java": {
+        "executable": 2,
+        "dev": 2,
+        "ktester": 1,
+        "ouedraogo": 1
+      },
+      "src/main/java/com/cedarsoftware/io/factory/MapFactory.java": {
+        "executable": 8,
+        "dev": 6,
+        "ktester": 8,
+        "ouedraogo": 8
+      },
+      "src/main/java/com/cedarsoftware/io/factory/RecordFactory.java": {
+        "executable": 25,
+        "dev": 0,
+        "ktester": 1,
+        "ouedraogo": 0
+      },
+      "src/main/java/com/cedarsoftware/io/factory/SealableListFactory.java": {
+        "executable": 2,
+        "dev": 2,
+        "ktester": 2,
+        "ouedraogo": 2
+      },
+      "src/main/java/com/cedarsoftware/io/factory/SealableMapFactory.java": {
+        "executable": 2,
+        "dev": 2,
+        "ktester": 1,
+        "ouedraogo": 1
+      },
+      "src/main/java/com/cedarsoftware/io/factory/SealableNavigableMapFactory.java": {
+        "executable": 2,
+        "dev": 2,
+        "ktester": 1,
+        "ouedraogo": 1
+      },
+      "src/main/java/com/cedarsoftware/io/factory/SealableNavigableSetFactory.java": {
+        "executable": 2,
+        "dev": 2,
+        "ktester": 1,
+        "ouedraogo": 1
+      },
+      "src/main/java/com/cedarsoftware/io/factory/SealableSetFactory.java": {
+        "executable": 2,
+        "dev": 2,
+        "ktester": 1,
+        "ouedraogo": 1
+      },
+      "src/main/java/com/cedarsoftware/io/factory/StackTraceElementFactory.java": {
+        "executable": 21,
+        "dev": 15,
+        "ktester": 5,
+        "ouedraogo": 19
+      },
+      "src/main/java/com/cedarsoftware/io/factory/ThrowableFactory.java": {
+        "executable": 24,
+        "dev": 18,
+        "ktester": 23,
+        "ouedraogo": 2
+      },
+      "src/main/java/com/cedarsoftware/io/prettyprint/JsonPrettyPrinter.java": {
+        "executable": 72,
+        "dev": 58,
+        "ktester": 0,
+        "ouedraogo": 71
+      },
+      "src/main/java/com/cedarsoftware/io/reflect/Accessor.java": {
+        "executable": 33,
+        "dev": 27,
+        "ktester": 30,
+        "ouedraogo": 32
+      },
+      "src/main/java/com/cedarsoftware/io/reflect/Injector.java": {
+        "executable": 42,
+        "dev": 23,
+        "ktester": 24,
+        "ouedraogo": 32
+      },
+      "src/main/java/com/cedarsoftware/io/reflect/factories/GetMethodAccessorFactory.java": {
+        "executable": 6,
+        "dev": 6,
+        "ktester": 6,
+        "ouedraogo": 6
+      },
+      "src/main/java/com/cedarsoftware/io/reflect/factories/IsMethodAccessorFactory.java": {
+        "executable": 6,
+        "dev": 6,
+        "ktester": 6,
+        "ouedraogo": 6
+      },
+      "src/main/java/com/cedarsoftware/io/reflect/factories/MethodInjectorFactory.java": {
+        "executable": 6,
+        "dev": 6,
+        "ktester": 6,
+        "ouedraogo": 6
+      },
+      "src/main/java/com/cedarsoftware/io/reflect/filters/field/EnumFieldFilter.java": {
+        "executable": 6,
+        "dev": 6,
+        "ktester": 5,
+        "ouedraogo": 6
+      },
+      "src/main/java/com/cedarsoftware/io/reflect/filters/field/ModifierMaskFilter.java": {
+        "executable": 4,
+        "dev": 0,
+        "ktester": 4,
+        "ouedraogo": 4
+      },
+      "src/main/java/com/cedarsoftware/io/reflect/filters/field/StaticFieldFilter.java": {
+        "executable": 2,
+        "dev": 2,
+        "ktester": 2,
+        "ouedraogo": 2
+      },
+      "src/main/java/com/cedarsoftware/io/reflect/filters/method/DefaultMethodFilter.java": {
+        "executable": 7,
+        "dev": 6,
+        "ktester": 7,
+        "ouedraogo": 7
+      },
+      "src/main/java/com/cedarsoftware/io/reflect/filters/method/NamedMethodFilter.java": {
+        "executable": 5,
+        "dev": 0,
+        "ktester": 5,
+        "ouedraogo": 5
+      },
+      "src/main/java/com/cedarsoftware/io/util/SingletonList.java": {
+        "executable": 83,
+        "dev": 9,
+        "ktester": 80,
+        "ouedraogo": 77
+      },
+      "src/main/java/com/cedarsoftware/io/util/SingletonMap.java": {
+        "executable": 43,
+        "dev": 13,
+        "ktester": 42,
+        "ouedraogo": 43
+      },
+      "src/main/java/com/cedarsoftware/io/util/SingletonSet.java": {
+        "executable": 35,
+        "dev": 9,
+        "ktester": 33,
+        "ouedraogo": 35
+      },
+      "src/main/java/com/cedarsoftware/io/writers/ByteArrayWriter.java": {
+        "executable": 5,
+        "dev": 0,
+        "ktester": 5,
+        "ouedraogo": 5
+      },
+      "src/main/java/com/cedarsoftware/io/writers/DurationWriter.java": {
+        "executable": 4,
+        "dev": 4,
+        "ktester": 4,
+        "ouedraogo": 4
+      },
+      "src/main/java/com/cedarsoftware/io/writers/LongWriter.java": {
+        "executable": 5,
+        "dev": 5,
+        "ktester": 5,
+        "ouedraogo": 5
+      },
+      "src/main/java/com/cedarsoftware/io/writers/PeriodWriter.java": {
+        "executable": 4,
+        "dev": 4,
+        "ktester": 4,
+        "ouedraogo": 4
+      },
+      "src/main/java/com/cedarsoftware/io/writers/ZoneIdWriter.java": {
+        "executable": 2,
+        "dev": 2,
+        "ktester": 2,
+        "ouedraogo": 2
+      },
+      "src/main/java/com/cedarsoftware/io/writers/ZoneOffsetWriter.java": {
+        "executable": 2,
+        "dev": 2,
+        "ktester": 2,
+        "ouedraogo": 2
+      }
+    }
+  },
+  "pushed": false,
+  "selection": "affected",
+  "selection_totals": {
+    "dev": {
+      "executed": 74393,
+      "carried": 16684
+    },
+    "ktester": {
+      "executed": 93073,
+      "carried": 148455
+    },
+    "ouedraogo": {
+      "executed": 34056,
+      "carried": 89810
+    }
+  },
+  "selection_control": {
+    "dev": {
+      "executed": 1030,
+      "carried": 0
+    },
+    "ktester": {
+      "executed": 2111,
+      "carried": 0
+    },
+    "ouedraogo": {
+      "executed": 1114,
+      "carried": 0
+    }
+  },
+  "execution": "batch",
+  "coverage_scope": "production",
+  "ignored_settings": [
+    "survival.flaky_rerun",
+    "survival.environment_errors"
+  ],
+  "dev_unmapped_excluded": 0,
+  "notes": [
+    "dev: excluded after control at t: 15; denominator used: 1015",
+    "ktester: excluded after control at t: 6; denominator used: 2105",
+    "ouedraogo: excluded after control at t: 0; denominator used: 1114",
+    "Batch execution measures production line coverage. Flaky and environment reruns are ignored for batch measurements."
+  ],
+  "control_excluded": {
+    "dev": 15,
+    "ktester": 6,
+    "ouedraogo": 0
+  },
+  "dev_build_discovery": {
+    "command": [
+      "mvn",
+      "-o",
+      "test",
+      "-Dmaven.test.failure.ignore=true"
+    ],
+    "cwd": "/repo/experiments/commit-survival/work/checkouts/0",
+    "exit_code": 0,
+    "timeout": false,
+    "seconds": 9.439,
+    "log": "results/dev-build-test-phase.log",
+    "input_sha256": "7749ce622444a12837d3a6e2eda2fc9bfbdf715be985a925bf7104493cf1a448",
+    "sha": "a6f9b6bbf0bd99cd9fa681d7ffeceb90ea87461e",
+    "complete": true,
+    "counts": {
+      "run": 1408,
+      "failed": 2,
+      "skipped": 5,
+      "methods_run": 1032,
+      "excluded": 21,
+      "unmapped": 4
+    },
+    "excluded_by_reason": {
+      "ambiguous-source-method": 2,
+      "disabled": 1,
+      "skipped": 4,
+      "not-reported-by-build": 14
+    },
+    "inherited_methods_run": 154,
+    "unmapped_by_reason": {
+      "ambiguous-source-method": 4
+    },
+    "reason_basis": "Skipped reports and literal module Surefire configuration/source annotations; otherwise not-reported-by-build"
+  }
+}

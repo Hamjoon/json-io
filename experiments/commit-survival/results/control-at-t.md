@@ -1,0 +1,8 @@
+# Control at t
+
+- dev: 1015/1030 passed.
+  excluded after control at t: 15; denominator used: 1015
+- ktester: 2105/2111 passed.
+  excluded after control at t: 6; denominator used: 2105
+- ouedraogo: 1114/1114 passed.
+  excluded after control at t: 0; denominator used: 1114
