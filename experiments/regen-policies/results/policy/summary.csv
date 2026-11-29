@@ -1,0 +1,5 @@
+policy,dev_regenerations,dev_entered_after_t,dev_alive,dev_segment_denominator,dev_changed_lines_covered,dev_changed_lines_executable,testpilot_regenerations,testpilot_entered_after_t,testpilot_alive,testpilot_segment_denominator,testpilot_changed_lines_covered,testpilot_changed_lines_executable
+none,0,0,434,1015,2478,4675,0,0,902,1097,1636,4675
+release-reset,2,2597,1359,1384,2778,4675,2,2019,1004,1036,1722,4675
+half-reset,1,815,802,815,2622,4675,0,0,902,1097,1636,4675
+half-fill,0,0,434,1015,2478,4675,0,0,902,1097,1636,4675

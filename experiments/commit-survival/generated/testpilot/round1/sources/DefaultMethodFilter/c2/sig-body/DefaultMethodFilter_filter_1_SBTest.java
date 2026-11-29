@@ -1,0 +1,44 @@
+package com.cedarsoftware.io.reflect.filters.method;
+
+import com.cedarsoftware.io.reflect.filters.method.DefaultMethodFilter;
+import org.junit.Test;
+import static org.junit.Assert.*;
+
+public class DefaultMethodFilter_filter_1_SBTest {
+
+    // Fixture classes
+    public static class PublicClass {
+        public static void staticMethod() {}
+        public void instanceMethod() {}
+        protected void protectedMethod() {}
+        void packageMethod() {}
+    }
+
+    // Package‑private (default) visibility class
+    static class PackagePrivateClass {
+        public void publicMethod() {}
+    }
+
+    @Test
+    public void testFilter() {
+        DefaultMethodFilter filter = new DefaultMethodFilter();
+
+        // static method → filtered (true)
+        assertTrue(filter.filter(PublicClass.class, "staticMethod"));
+
+        // public instance method → not filtered (false)
+        assertFalse(filter.filter(PublicClass.class, "instanceMethod"));
+
+        // protected method → filtered (true)
+        assertTrue(filter.filter(PublicClass.class, "protectedMethod"));
+
+        // package‑private method → filtered (true)
+        assertTrue(filter.filter(PublicClass.class, "packageMethod"));
+
+        // method declared in a non‑public class → filtered (true)
+        assertTrue(filter.filter(PackagePrivateClass.class, "publicMethod"));
+
+        // method does not exist → not filtered (false)
+        assertFalse(filter.filter(PublicClass.class, "nonExistingMethod"));
+    }
+}

@@ -1,0 +1,44 @@
+package com.cedarsoftware.io;
+
+import com.cedarsoftware.io.WriteOptionsBuilder;
+import org.junit.Test;
+
+import java.lang.reflect.Field;
+import java.util.HashMap;
+import java.util.Map;
+
+import static org.junit.Assert.*;
+
+public class WriteOptionsBuilder_removePermanentAliasTypeNamesMatching_3_SUTest {
+
+    @Test
+    public void testRemovePermanentAliasTypeNamesMatching() throws Exception {
+        // Access the private static map that holds permanent alias type names
+        Field aliasField = WriteOptionsBuilder.class.getDeclaredField("PERMANENT_ALIAS_TYPE_NAMES");
+        aliasField.setAccessible(true);
+
+        // Preserve the original state so the test does not affect other tests
+        @SuppressWarnings("unchecked")
+        Map<String, String> original = new HashMap<>((Map<String, String>) aliasField.get(null));
+
+        try {
+            // Add a permanent alias that we will later try to remove
+            WriteOptionsBuilder.addPermanentAliasTypeName("myAlias", "com.example.MyClass");
+
+            @SuppressWarnings("unchecked")
+            Map<String, String> aliasMap = (Map<String, String>) aliasField.get(null);
+            assertTrue("Alias should have been added", aliasMap.containsKey("myAlias"));
+            assertEquals("com.example.MyClass", aliasMap.get("myAlias"));
+
+            // Remove aliases that match the given pattern
+            WriteOptionsBuilder.removePermanentAliasTypeNamesMatching("com.example.*");
+
+            @SuppressWarnings("unchecked")
+            Map<String, String> afterRemoval = (Map<String, String>) aliasField.get(null);
+            assertFalse("Alias should have been removed by pattern", afterRemoval.containsKey("myAlias"));
+        } finally {
+            // Restore the original map to avoid side‑effects for other tests
+            aliasField.set(null, original);
+        }
+    }
+}

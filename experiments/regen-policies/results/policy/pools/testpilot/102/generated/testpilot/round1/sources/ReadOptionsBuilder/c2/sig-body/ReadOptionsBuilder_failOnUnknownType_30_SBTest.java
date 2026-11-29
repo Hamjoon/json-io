@@ -1,0 +1,25 @@
+package com.cedarsoftware.io;
+
+import org.junit.Test;
+import static org.junit.Assert.*;
+
+public class ReadOptionsBuilder_failOnUnknownType_30_SBTest {
+
+    @Test
+    public void testFailOnUnknownType() {
+        // Create a fresh builder and verify the default value (should be false)
+        ReadOptionsBuilder builder = new ReadOptionsBuilder();
+        ReadOptions defaultOptions = builder.build();
+        assertFalse("Default failOnUnknownType should be false", defaultOptions.failOnUnknownType);
+
+        // Enable the flag and verify it is set to true
+        builder.failOnUnknownType(true);
+        ReadOptions enabledOptions = builder.build();
+        assertTrue("failOnUnknownType should be true after enabling", enabledOptions.failOnUnknownType);
+
+        // Disable the flag again and verify it returns to false
+        builder.failOnUnknownType(false);
+        ReadOptions disabledOptions = builder.build();
+        assertFalse("failOnUnknownType should be false after disabling", disabledOptions.failOnUnknownType);
+    }
+}

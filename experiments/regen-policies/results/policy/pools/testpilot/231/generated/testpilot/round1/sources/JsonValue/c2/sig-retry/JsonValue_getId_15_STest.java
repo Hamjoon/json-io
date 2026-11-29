@@ -1,0 +1,21 @@
+package com.cedarsoftware.io;
+
+import org.junit.Test;
+import static org.junit.Assert.*;
+
+public class JsonValue_getId_15_STest {
+
+    @Test
+    public void testGetId() {
+        // Arrange: create a concrete JsonValue with a known id
+        long expectedId = 987654321L;
+        JsonValue jsonValue = new JsonValueImpl("sample", expectedId);
+
+        // Act: retrieve the id via the getter
+        long actualId = jsonValue.getId();
+
+        // Assert: the returned id must match the one supplied at construction
+        assertEquals("JsonValue#getId() should return the id supplied to the constructor",
+                     expectedId, actualId);
+    }
+}

@@ -1,0 +1,67 @@
+package com.cedarsoftware.io;
+
+import com.cedarsoftware.io.MetaUtils;
+import org.junit.Test;
+import static org.junit.Assert.*;
+import java.util.Date;
+import java.sql.Timestamp;
+import java.math.BigDecimal;
+import java.math.BigInteger;
+import java.util.List;
+import java.util.ArrayList;
+
+/**
+ * Tests for {@link MetaUtils#isLogicalPrimitive(Class)}.
+ */
+public class MetaUtils_isLogicalPrimitive_20_SBTest {
+
+    // Simple enum for testing enum handling
+    private enum SampleEnum { ONE, TWO }
+
+    @Test
+    public void testIsLogicalPrimitive() {
+        // primitives
+        assertTrue(MetaUtils.isLogicalPrimitive(boolean.class));
+        assertTrue(MetaUtils.isLogicalPrimitive(byte.class));
+        assertTrue(MetaUtils.isLogicalPrimitive(char.class));
+        assertTrue(MetaUtils.isLogicalPrimitive(short.class));
+        assertTrue(MetaUtils.isLogicalPrimitive(int.class));
+        assertTrue(MetaUtils.isLogicalPrimitive(long.class));
+        assertTrue(MetaUtils.isLogicalPrimitive(float.class));
+        assertTrue(MetaUtils.isLogicalPrimitive(double.class));
+
+        // wrapper types (are primitives via isPrimitive check)
+        assertTrue(MetaUtils.isLogicalPrimitive(Boolean.class));
+        assertTrue(MetaUtils.isLogicalPrimitive(Byte.class));
+        assertTrue(MetaUtils.isLogicalPrimitive(Character.class));
+        assertTrue(MetaUtils.isLogicalPrimitive(Short.class));
+        assertTrue(MetaUtils.isLogicalPrimitive(Integer.class));
+        assertTrue(MetaUtils.isLogicalPrimitive(Long.class));
+        assertTrue(MetaUtils.isLogicalPrimitive(Float.class));
+        assertTrue(MetaUtils.isLogicalPrimitive(Double.class));
+
+        // String
+        assertTrue(MetaUtils.isLogicalPrimitive(String.class));
+
+        // Number subclasses
+        assertTrue(MetaUtils.isLogicalPrimitive(Number.class));
+        assertTrue(MetaUtils.isLogicalPrimitive(BigDecimal.class));
+        assertTrue(MetaUtils.isLogicalPrimitive(BigInteger.class));
+
+        // Date subclasses
+        assertTrue(MetaUtils.isLogicalPrimitive(Date.class));
+        assertTrue(MetaUtils.isLogicalPrimitive(Timestamp.class));
+
+        // Enum
+        assertTrue(MetaUtils.isLogicalPrimitive(SampleEnum.class));
+
+        // Class object
+        assertTrue(MetaUtils.isLogicalPrimitive(Class.class));
+
+        // Non‑logical types – should be false
+        assertFalse(MetaUtils.isLogicalPrimitive(Object.class));
+        assertFalse(MetaUtils.isLogicalPrimitive(StringBuilder.class));
+        assertFalse(MetaUtils.isLogicalPrimitive(List.class));
+        assertFalse(MetaUtils.isLogicalPrimitive(ArrayList.class));
+    }
+}

@@ -1,0 +1,1167 @@
+{
+  "environment_reruns": {
+    "dev": 0,
+    "testpilot": 0
+  },
+  "environment_rerun_unit": "method attempts; derived groups inherit their source observations",
+  "status": "completed-with-unavailable-measurements",
+  "finished": "2026-11-28T07:56:56.559076+00:00",
+  "denominators": {
+    "dev": 1015,
+    "testpilot": 1097
+  },
+  "final_survivors": {
+    "dev": 434,
+    "testpilot": 902
+  },
+  "model_rounds": {
+    "testpilot": {
+      "config_hash": "27ec20db9eeb48a83f9a8cac20f54cf0a4b12bd365980cd7efb9dde9931ad747",
+      "rounds": [
+        {
+          "round": 1,
+          "directory": "round1",
+          "funnel": {
+            "group": "testpilot",
+            "round": "round1",
+            "files": 4031,
+            "compiled": 2211,
+            "methods": 4077,
+            "stable_runs": 1,
+            "stable_passed": 1106,
+            "duplicates": 9,
+            "kept_this_round": 1097,
+            "total_kept": 1097,
+            "developer_denominator": 1015,
+            "ratio_to_dev": 1.0807881773399015,
+            "per_prompt": {
+              "sig": {
+                "files": 734,
+                "compiled": 392,
+                "methods": 734,
+                "stable": 136,
+                "duplicates": 0,
+                "kept": 136
+              },
+              "sig-body": {
+                "files": 734,
+                "compiled": 442,
+                "methods": 733,
+                "stable": 308,
+                "duplicates": 4,
+                "kept": 304
+              },
+              "sig-body-doc": {
+                "files": 352,
+                "compiled": 200,
+                "methods": 349,
+                "stable": 124,
+                "duplicates": 0,
+                "kept": 124
+              },
+              "sig-body-doc-retry": {
+                "files": 228,
+                "compiled": 124,
+                "methods": 228,
+                "stable": 50,
+                "duplicates": 0,
+                "kept": 50
+              },
+              "sig-body-doc-usage": {
+                "files": 42,
+                "compiled": 26,
+                "methods": 42,
+                "stable": 16,
+                "duplicates": 0,
+                "kept": 16
+              },
+              "sig-body-doc-usage-retry": {
+                "files": 26,
+                "compiled": 19,
+                "methods": 26,
+                "stable": 16,
+                "duplicates": 0,
+                "kept": 16
+              },
+              "sig-body-retry": {
+                "files": 426,
+                "compiled": 237,
+                "methods": 433,
+                "stable": 127,
+                "duplicates": 0,
+                "kept": 127
+              },
+              "sig-body-usage": {
+                "files": 48,
+                "compiled": 32,
+                "methods": 48,
+                "stable": 23,
+                "duplicates": 0,
+                "kept": 23
+              },
+              "sig-body-usage-retry": {
+                "files": 25,
+                "compiled": 14,
+                "methods": 25,
+                "stable": 12,
+                "duplicates": 0,
+                "kept": 12
+              },
+              "sig-doc": {
+                "files": 351,
+                "compiled": 123,
+                "methods": 350,
+                "stable": 45,
+                "duplicates": 0,
+                "kept": 45
+              },
+              "sig-doc-retry": {
+                "files": 306,
+                "compiled": 152,
+                "methods": 308,
+                "stable": 41,
+                "duplicates": 0,
+                "kept": 41
+              },
+              "sig-doc-usage": {
+                "files": 42,
+                "compiled": 30,
+                "methods": 41,
+                "stable": 9,
+                "duplicates": 2,
+                "kept": 7
+              },
+              "sig-doc-usage-retry": {
+                "files": 33,
+                "compiled": 28,
+                "methods": 33,
+                "stable": 8,
+                "duplicates": 0,
+                "kept": 8
+              },
+              "sig-retry": {
+                "files": 598,
+                "compiled": 345,
+                "methods": 641,
+                "stable": 174,
+                "duplicates": 3,
+                "kept": 171
+              },
+              "sig-usage": {
+                "files": 48,
+                "compiled": 24,
+                "methods": 48,
+                "stable": 10,
+                "duplicates": 0,
+                "kept": 10
+              },
+              "sig-usage-retry": {
+                "files": 38,
+                "compiled": 23,
+                "methods": 38,
+                "stable": 7,
+                "duplicates": 0,
+                "kept": 7
+              }
+            },
+            "dev_unmapped_excluded": 0,
+            "notes": []
+          },
+          "model_calls": 4035
+        }
+      ],
+      "stopped": "max-rounds"
+    }
+  },
+  "phase_seconds": {
+    "prepare": 31.39,
+    "scope": 12.64,
+    "generate": 9184.446,
+    "screen": 14889.583,
+    "control": 411.649,
+    "survive": 27913.507,
+    "cover": 192.186
+  },
+  "final_verification": {
+    "nonincreasing": true,
+    "raw_count_matches": true,
+    "missing_survival_records": 0,
+    "missing_coverage_records": 60
+  },
+  "survival_consistency": {
+    "nonincreasing": true,
+    "index_zero_equals_denominators": true,
+    "raw_records": 540,
+    "expected_raw_records": 540,
+    "raw_count_matches": true,
+    "missing_records": [],
+    "build_fail_indices": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      72,
+      74,
+      75,
+      76,
+      77,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      111,
+      136,
+      182,
+      183,
+      241,
+      248,
+      249,
+      250,
+      251
+    ],
+    "measured_raw_records": 540,
+    "derived_raw_records": 0,
+    "expected_measured_raw_records": 540,
+    "expected_derived_raw_records": 0,
+    "skipped_indices": [
+      4,
+      7,
+      20,
+      26,
+      41,
+      44,
+      52,
+      53,
+      54,
+      73,
+      81,
+      82,
+      83,
+      87,
+      89,
+      100,
+      101,
+      103,
+      107,
+      108,
+      109,
+      114,
+      116,
+      124,
+      125,
+      126,
+      130,
+      131,
+      132,
+      135,
+      137,
+      138,
+      141,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      184,
+      185,
+      188,
+      189,
+      190,
+      191,
+      192,
+      194,
+      195,
+      197,
+      199,
+      200,
+      201,
+      202,
+      204,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      216,
+      217,
+      218,
+      221,
+      223,
+      224,
+      226,
+      227,
+      228,
+      229,
+      230,
+      232,
+      237,
+      238,
+      239,
+      244,
+      246,
+      256,
+      258,
+      260,
+      262,
+      264,
+      266,
+      268,
+      273,
+      282,
+      284,
+      296,
+      297,
+      298,
+      300
+    ]
+  },
+  "coverage_consistency": {
+    "coverage_indices": 178,
+    "production_changes": 166,
+    "identical_executable_line_sets": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28,
+      39,
+      43,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      78,
+      79,
+      80,
+      84,
+      85,
+      86,
+      88,
+      96,
+      97,
+      98,
+      99,
+      102,
+      104,
+      105,
+      110,
+      112,
+      113,
+      115,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      127,
+      128,
+      129,
+      133,
+      134,
+      139,
+      140,
+      142,
+      143,
+      151,
+      152,
+      153,
+      154,
+      155,
+      181,
+      186,
+      187,
+      193,
+      196,
+      198,
+      203,
+      205,
+      215,
+      219,
+      220,
+      222,
+      225,
+      231,
+      233,
+      234,
+      235,
+      236,
+      240,
+      242,
+      243,
+      245,
+      247,
+      252,
+      253,
+      254,
+      255,
+      257,
+      259,
+      261,
+      263,
+      265,
+      267,
+      269,
+      270,
+      271,
+      272,
+      274,
+      275,
+      276,
+      277,
+      278,
+      279,
+      280,
+      281,
+      283,
+      285,
+      286,
+      287,
+      288,
+      289,
+      290,
+      291,
+      292,
+      293,
+      294,
+      295,
+      299
+    ],
+    "missing": [
+      {
+        "index": 29,
+        "group": "dev"
+      },
+      {
+        "index": 29,
+        "group": "testpilot"
+      },
+      {
+        "index": 30,
+        "group": "dev"
+      },
+      {
+        "index": 30,
+        "group": "testpilot"
+      },
+      {
+        "index": 31,
+        "group": "dev"
+      },
+      {
+        "index": 31,
+        "group": "testpilot"
+      },
+      {
+        "index": 32,
+        "group": "dev"
+      },
+      {
+        "index": 32,
+        "group": "testpilot"
+      },
+      {
+        "index": 33,
+        "group": "dev"
+      },
+      {
+        "index": 33,
+        "group": "testpilot"
+      },
+      {
+        "index": 34,
+        "group": "dev"
+      },
+      {
+        "index": 34,
+        "group": "testpilot"
+      },
+      {
+        "index": 35,
+        "group": "dev"
+      },
+      {
+        "index": 35,
+        "group": "testpilot"
+      },
+      {
+        "index": 36,
+        "group": "dev"
+      },
+      {
+        "index": 36,
+        "group": "testpilot"
+      },
+      {
+        "index": 37,
+        "group": "dev"
+      },
+      {
+        "index": 37,
+        "group": "testpilot"
+      },
+      {
+        "index": 38,
+        "group": "dev"
+      },
+      {
+        "index": 38,
+        "group": "testpilot"
+      },
+      {
+        "index": 72,
+        "group": "dev"
+      },
+      {
+        "index": 72,
+        "group": "testpilot"
+      },
+      {
+        "index": 74,
+        "group": "dev"
+      },
+      {
+        "index": 74,
+        "group": "testpilot"
+      },
+      {
+        "index": 75,
+        "group": "dev"
+      },
+      {
+        "index": 75,
+        "group": "testpilot"
+      },
+      {
+        "index": 76,
+        "group": "dev"
+      },
+      {
+        "index": 76,
+        "group": "testpilot"
+      },
+      {
+        "index": 77,
+        "group": "dev"
+      },
+      {
+        "index": 77,
+        "group": "testpilot"
+      },
+      {
+        "index": 90,
+        "group": "dev"
+      },
+      {
+        "index": 90,
+        "group": "testpilot"
+      },
+      {
+        "index": 91,
+        "group": "dev"
+      },
+      {
+        "index": 91,
+        "group": "testpilot"
+      },
+      {
+        "index": 92,
+        "group": "dev"
+      },
+      {
+        "index": 92,
+        "group": "testpilot"
+      },
+      {
+        "index": 93,
+        "group": "dev"
+      },
+      {
+        "index": 93,
+        "group": "testpilot"
+      },
+      {
+        "index": 94,
+        "group": "dev"
+      },
+      {
+        "index": 94,
+        "group": "testpilot"
+      },
+      {
+        "index": 95,
+        "group": "dev"
+      },
+      {
+        "index": 95,
+        "group": "testpilot"
+      },
+      {
+        "index": 111,
+        "group": "dev"
+      },
+      {
+        "index": 111,
+        "group": "testpilot"
+      },
+      {
+        "index": 136,
+        "group": "dev"
+      },
+      {
+        "index": 136,
+        "group": "testpilot"
+      },
+      {
+        "index": 182,
+        "group": "dev"
+      },
+      {
+        "index": 182,
+        "group": "testpilot"
+      },
+      {
+        "index": 183,
+        "group": "dev"
+      },
+      {
+        "index": 183,
+        "group": "testpilot"
+      },
+      {
+        "index": 241,
+        "group": "dev"
+      },
+      {
+        "index": 241,
+        "group": "testpilot"
+      },
+      {
+        "index": 248,
+        "group": "dev"
+      },
+      {
+        "index": 248,
+        "group": "testpilot"
+      },
+      {
+        "index": 249,
+        "group": "dev"
+      },
+      {
+        "index": 249,
+        "group": "testpilot"
+      },
+      {
+        "index": 250,
+        "group": "dev"
+      },
+      {
+        "index": 250,
+        "group": "testpilot"
+      },
+      {
+        "index": 251,
+        "group": "dev"
+      },
+      {
+        "index": 251,
+        "group": "testpilot"
+      }
+    ],
+    "zero_executable_change_commits": 14,
+    "unavailable_commits": 30,
+    "totals": {
+      "all": {
+        "executable": 4675,
+        "dev": 2478,
+        "testpilot": 1636,
+        "methods_lost_in_listed_commits": {
+          "dev": 580,
+          "testpilot": 159
+        }
+      },
+      "scope": {
+        "executable": 3491,
+        "dev": 2011,
+        "testpilot": 1466,
+        "methods_lost_in_listed_commits": {
+          "dev": 567,
+          "testpilot": 145
+        }
+      },
+      "other": {
+        "executable": 1184,
+        "dev": 467,
+        "testpilot": 170,
+        "methods_lost_in_listed_commits": {
+          "dev": 175,
+          "testpilot": 105
+        }
+      }
+    },
+    "baseline": {
+      "src/main/java/com/cedarsoftware/io/ArgumentHelper.java": {
+        "executable": 9,
+        "dev": 7,
+        "testpilot": 8
+      },
+      "src/main/java/com/cedarsoftware/io/JsonIo.java": {
+        "executable": 198,
+        "dev": 46,
+        "testpilot": 44
+      },
+      "src/main/java/com/cedarsoftware/io/JsonObject.java": {
+        "executable": 115,
+        "dev": 109,
+        "testpilot": 79
+      },
+      "src/main/java/com/cedarsoftware/io/JsonParser.java": {
+        "executable": 305,
+        "dev": 287,
+        "testpilot": 210
+      },
+      "src/main/java/com/cedarsoftware/io/JsonReader.java": {
+        "executable": 106,
+        "dev": 94,
+        "testpilot": 48
+      },
+      "src/main/java/com/cedarsoftware/io/JsonValue.java": {
+        "executable": 44,
+        "dev": 38,
+        "testpilot": 39
+      },
+      "src/main/java/com/cedarsoftware/io/JsonWriter.java": {
+        "executable": 808,
+        "dev": 765,
+        "testpilot": 361
+      },
+      "src/main/java/com/cedarsoftware/io/MapResolver.java": {
+        "executable": 74,
+        "dev": 73,
+        "testpilot": 6
+      },
+      "src/main/java/com/cedarsoftware/io/MetaUtils.java": {
+        "executable": 317,
+        "dev": 284,
+        "testpilot": 287
+      },
+      "src/main/java/com/cedarsoftware/io/ObjectResolver.java": {
+        "executable": 328,
+        "dev": 300,
+        "testpilot": 178
+      },
+      "src/main/java/com/cedarsoftware/io/Primitives.java": {
+        "executable": 21,
+        "dev": 21,
+        "testpilot": 21
+      },
+      "src/main/java/com/cedarsoftware/io/ReadOptionsBuilder.java": {
+        "executable": 485,
+        "dev": 407,
+        "testpilot": 372
+      },
+      "src/main/java/com/cedarsoftware/io/Resolver.java": {
+        "executable": 264,
+        "dev": 219,
+        "testpilot": 141
+      },
+      "src/main/java/com/cedarsoftware/io/SealedSupplier.java": {
+        "executable": 5,
+        "dev": 5,
+        "testpilot": 5
+      },
+      "src/main/java/com/cedarsoftware/io/Unsafe.java": {
+        "executable": 17,
+        "dev": 9,
+        "testpilot": 9
+      },
+      "src/main/java/com/cedarsoftware/io/WriteOptionsBuilder.java": {
+        "executable": 391,
+        "dev": 345,
+        "testpilot": 315
+      },
+      "src/main/java/com/cedarsoftware/io/factory/ArrayFactory.java": {
+        "executable": 35,
+        "dev": 33,
+        "testpilot": 5
+      },
+      "src/main/java/com/cedarsoftware/io/factory/CharacterPrimArrayFactory.java": {
+        "executable": 14,
+        "dev": 13,
+        "testpilot": 14
+      },
+      "src/main/java/com/cedarsoftware/io/factory/CollectionFactory.java": {
+        "executable": 16,
+        "dev": 12,
+        "testpilot": 16
+      },
+      "src/main/java/com/cedarsoftware/io/factory/ConvertableFactory.java": {
+        "executable": 21,
+        "dev": 18,
+        "testpilot": 5
+      },
+      "src/main/java/com/cedarsoftware/io/factory/EmptyEnumerationFactory.java": {
+        "executable": 2,
+        "dev": 2,
+        "testpilot": 2
+      },
+      "src/main/java/com/cedarsoftware/io/factory/EmptyIteratorFactory.java": {
+        "executable": 2,
+        "dev": 2,
+        "testpilot": 2
+      },
+      "src/main/java/com/cedarsoftware/io/factory/EmptyListFactory.java": {
+        "executable": 2,
+        "dev": 2,
+        "testpilot": 2
+      },
+      "src/main/java/com/cedarsoftware/io/factory/EmptyListIteratorFactory.java": {
+        "executable": 2,
+        "dev": 2,
+        "testpilot": 2
+      },
+      "src/main/java/com/cedarsoftware/io/factory/EmptyMapFactory.java": {
+        "executable": 2,
+        "dev": 2,
+        "testpilot": 2
+      },
+      "src/main/java/com/cedarsoftware/io/factory/EmptyNavigableMapFactory.java": {
+        "executable": 2,
+        "dev": 2,
+        "testpilot": 2
+      },
+      "src/main/java/com/cedarsoftware/io/factory/EmptyNavigableSetFactory.java": {
+        "executable": 2,
+        "dev": 2,
+        "testpilot": 2
+      },
+      "src/main/java/com/cedarsoftware/io/factory/EmptySetFactory.java": {
+        "executable": 2,
+        "dev": 2,
+        "testpilot": 2
+      },
+      "src/main/java/com/cedarsoftware/io/factory/EnumClassFactory.java": {
+        "executable": 14,
+        "dev": 12,
+        "testpilot": 14
+      },
+      "src/main/java/com/cedarsoftware/io/factory/ImmutableListFactory.java": {
+        "executable": 2,
+        "dev": 2,
+        "testpilot": 1
+      },
+      "src/main/java/com/cedarsoftware/io/factory/ImmutableSetFactory.java": {
+        "executable": 2,
+        "dev": 2,
+        "testpilot": 1
+      },
+      "src/main/java/com/cedarsoftware/io/factory/MapFactory.java": {
+        "executable": 8,
+        "dev": 6,
+        "testpilot": 8
+      },
+      "src/main/java/com/cedarsoftware/io/factory/RecordFactory.java": {
+        "executable": 25,
+        "dev": 0,
+        "testpilot": 1
+      },
+      "src/main/java/com/cedarsoftware/io/factory/SealableListFactory.java": {
+        "executable": 2,
+        "dev": 2,
+        "testpilot": 2
+      },
+      "src/main/java/com/cedarsoftware/io/factory/SealableMapFactory.java": {
+        "executable": 2,
+        "dev": 2,
+        "testpilot": 1
+      },
+      "src/main/java/com/cedarsoftware/io/factory/SealableNavigableMapFactory.java": {
+        "executable": 2,
+        "dev": 2,
+        "testpilot": 2
+      },
+      "src/main/java/com/cedarsoftware/io/factory/SealableNavigableSetFactory.java": {
+        "executable": 2,
+        "dev": 2,
+        "testpilot": 2
+      },
+      "src/main/java/com/cedarsoftware/io/factory/SealableSetFactory.java": {
+        "executable": 2,
+        "dev": 2,
+        "testpilot": 1
+      },
+      "src/main/java/com/cedarsoftware/io/factory/StackTraceElementFactory.java": {
+        "executable": 21,
+        "dev": 15,
+        "testpilot": 16
+      },
+      "src/main/java/com/cedarsoftware/io/factory/ThrowableFactory.java": {
+        "executable": 24,
+        "dev": 18,
+        "testpilot": 24
+      },
+      "src/main/java/com/cedarsoftware/io/prettyprint/JsonPrettyPrinter.java": {
+        "executable": 72,
+        "dev": 58,
+        "testpilot": 68
+      },
+      "src/main/java/com/cedarsoftware/io/reflect/Accessor.java": {
+        "executable": 33,
+        "dev": 27,
+        "testpilot": 25
+      },
+      "src/main/java/com/cedarsoftware/io/reflect/Injector.java": {
+        "executable": 42,
+        "dev": 23,
+        "testpilot": 25
+      },
+      "src/main/java/com/cedarsoftware/io/reflect/factories/GetMethodAccessorFactory.java": {
+        "executable": 6,
+        "dev": 6,
+        "testpilot": 6
+      },
+      "src/main/java/com/cedarsoftware/io/reflect/factories/IsMethodAccessorFactory.java": {
+        "executable": 6,
+        "dev": 6,
+        "testpilot": 5
+      },
+      "src/main/java/com/cedarsoftware/io/reflect/factories/MethodInjectorFactory.java": {
+        "executable": 6,
+        "dev": 6,
+        "testpilot": 6
+      },
+      "src/main/java/com/cedarsoftware/io/reflect/filters/field/EnumFieldFilter.java": {
+        "executable": 6,
+        "dev": 6,
+        "testpilot": 6
+      },
+      "src/main/java/com/cedarsoftware/io/reflect/filters/field/ModifierMaskFilter.java": {
+        "executable": 4,
+        "dev": 0,
+        "testpilot": 4
+      },
+      "src/main/java/com/cedarsoftware/io/reflect/filters/field/StaticFieldFilter.java": {
+        "executable": 2,
+        "dev": 2,
+        "testpilot": 2
+      },
+      "src/main/java/com/cedarsoftware/io/reflect/filters/method/DefaultMethodFilter.java": {
+        "executable": 7,
+        "dev": 6,
+        "testpilot": 7
+      },
+      "src/main/java/com/cedarsoftware/io/reflect/filters/method/NamedMethodFilter.java": {
+        "executable": 5,
+        "dev": 0,
+        "testpilot": 5
+      },
+      "src/main/java/com/cedarsoftware/io/util/SingletonList.java": {
+        "executable": 83,
+        "dev": 9,
+        "testpilot": 83
+      },
+      "src/main/java/com/cedarsoftware/io/util/SingletonMap.java": {
+        "executable": 43,
+        "dev": 13,
+        "testpilot": 43
+      },
+      "src/main/java/com/cedarsoftware/io/util/SingletonSet.java": {
+        "executable": 35,
+        "dev": 9,
+        "testpilot": 35
+      },
+      "src/main/java/com/cedarsoftware/io/writers/ByteArrayWriter.java": {
+        "executable": 5,
+        "dev": 0,
+        "testpilot": 5
+      },
+      "src/main/java/com/cedarsoftware/io/writers/DurationWriter.java": {
+        "executable": 4,
+        "dev": 4,
+        "testpilot": 4
+      },
+      "src/main/java/com/cedarsoftware/io/writers/LongWriter.java": {
+        "executable": 5,
+        "dev": 5,
+        "testpilot": 5
+      },
+      "src/main/java/com/cedarsoftware/io/writers/PeriodWriter.java": {
+        "executable": 4,
+        "dev": 4,
+        "testpilot": 4
+      },
+      "src/main/java/com/cedarsoftware/io/writers/ZoneIdWriter.java": {
+        "executable": 2,
+        "dev": 2,
+        "testpilot": 2
+      },
+      "src/main/java/com/cedarsoftware/io/writers/ZoneOffsetWriter.java": {
+        "executable": 2,
+        "dev": 2,
+        "testpilot": 2
+      }
+    }
+  },
+  "pushed": false,
+  "selection": "affected",
+  "selection_totals": {
+    "dev": {
+      "executed": 74393,
+      "carried": 16684
+    },
+    "testpilot": {
+      "executed": 54885,
+      "carried": 89007
+    }
+  },
+  "selection_control": {
+    "dev": {
+      "executed": 1030,
+      "carried": 0
+    },
+    "testpilot": {
+      "executed": 1097,
+      "carried": 0
+    }
+  },
+  "execution": "batch",
+  "coverage_scope": "production",
+  "ignored_settings": [
+    "survival.flaky_rerun",
+    "survival.environment_errors"
+  ],
+  "dev_unmapped_excluded": 0,
+  "notes": [
+    "dev: excluded after control at t: 15; denominator used: 1015",
+    "testpilot: excluded after control at t: 0; denominator used: 1097",
+    "Batch execution measures production line coverage. Flaky and environment reruns are ignored for batch measurements."
+  ],
+  "control_excluded": {
+    "dev": 15,
+    "testpilot": 0
+  },
+  "dev_build_discovery": {
+    "command": [
+      "mvn",
+      "-o",
+      "test",
+      "-Dmaven.test.failure.ignore=true"
+    ],
+    "cwd": "/repo/experiments/commit-survival/work/checkouts/0",
+    "exit_code": 0,
+    "timeout": false,
+    "seconds": 9.439,
+    "log": "results/dev-build-test-phase.log",
+    "input_sha256": "7749ce622444a12837d3a6e2eda2fc9bfbdf715be985a925bf7104493cf1a448",
+    "sha": "a6f9b6bbf0bd99cd9fa681d7ffeceb90ea87461e",
+    "complete": true,
+    "counts": {
+      "run": 1408,
+      "failed": 2,
+      "skipped": 5,
+      "methods_run": 1032,
+      "excluded": 21,
+      "unmapped": 4
+    },
+    "excluded_by_reason": {
+      "ambiguous-source-method": 2,
+      "disabled": 1,
+      "skipped": 4,
+      "not-reported-by-build": 14
+    },
+    "inherited_methods_run": 154,
+    "unmapped_by_reason": {
+      "ambiguous-source-method": 4
+    },
+    "reason_basis": "Skipped reports and literal module Surefire configuration/source annotations; otherwise not-reported-by-build"
+  },
+  "imported_dev_results": {
+    "source": "/opt/experiment/experiment-projects/json-io/.local/work/week3-restore/extracted/experiments/commit-survival",
+    "groups": [
+      "dev"
+    ],
+    "imported": "2026-11-27T16:51:25.236915+00:00",
+    "source_sha256": "6735d2da7d08829736118a563515dfc1cc876c4b39d049a3c21dec2dff2a4a0a"
+  }
+}
