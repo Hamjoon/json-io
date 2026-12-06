@@ -1,0 +1,50 @@
+package com.cedarsoftware.io.factory;
+
+import com.cedarsoftware.io.JsonObject;
+import com.cedarsoftware.io.Resolver;
+import org.junit.Test;
+import static org.junit.Assert.*;
+import org.hamcrest.Matchers;
+import static org.hamcrest.MatcherAssert.assertThat;
+import org.mockito.Mockito;
+
+import java.util.Iterator;
+import java.util.NoSuchElementException;
+
+/**
+ * Tests for {@link EmptyIteratorFactory#newInstance(Class, JsonObject, Resolver)}.
+ */
+public class EmptyIteratorFactory_newInstance_1_STest {
+
+    @Test
+    public void testNewInstance() {
+        // Arrange: create the factory and mock dependencies
+        EmptyIteratorFactory factory = new EmptyIteratorFactory();
+        JsonObject mockJson = Mockito.mock(JsonObject.class);
+        Resolver mockResolver = Mockito.mock(Resolver.class);
+
+        // Act: request an empty iterator for the Iterator class
+        Object result = factory.newInstance(Iterator.class, mockJson, mockResolver);
+
+        // Assert: the result should be a non‑null Iterator with no elements
+        assertNotNull("Factory should not return null", result);
+        assertTrue("Result should be an Iterator", result instanceof Iterator);
+
+        @SuppressWarnings("unchecked")
+        Iterator<Object> iterator = (Iterator<Object>) result;
+
+        // The iterator must report no elements
+        assertFalse("Empty iterator should have no next element", iterator.hasNext());
+
+        // Calling next() on an empty iterator should throw NoSuchElementException
+        try {
+            iterator.next();
+            fail("Calling next() on an empty iterator should throw NoSuchElementException");
+        } catch (NoSuchElementException expected) {
+            // expected path
+        }
+
+        // Verify that the factory does not interact with the JsonObject or Resolver
+        Mockito.verifyZeroInteractions(mockJson, mockResolver);
+    }
+}

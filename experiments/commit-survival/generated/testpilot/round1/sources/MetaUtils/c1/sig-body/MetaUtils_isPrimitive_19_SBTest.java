@@ -1,0 +1,35 @@
+package com.cedarsoftware.io;
+
+import com.cedarsoftware.io.MetaUtils;
+import org.junit.Test;
+import static org.junit.Assert.*;
+
+public class MetaUtils_isPrimitive_19_SBTest {
+
+    @Test
+    public void testIsPrimitive() {
+        // Primitive types should return true
+        assertTrue(MetaUtils.isPrimitive(boolean.class));
+        assertTrue(MetaUtils.isPrimitive(byte.class));
+        assertTrue(MetaUtils.isPrimitive(char.class));
+        assertTrue(MetaUtils.isPrimitive(short.class));
+        assertTrue(MetaUtils.isPrimitive(int.class));
+        assertTrue(MetaUtils.isPrimitive(long.class));
+        assertTrue(MetaUtils.isPrimitive(float.class));
+        assertTrue(MetaUtils.isPrimitive(double.class));
+        assertTrue(MetaUtils.isPrimitive(void.class));
+
+        // Wrapper types and other classes should return false
+        assertFalse(MetaUtils.isPrimitive(Boolean.class));
+        assertFalse(MetaUtils.isPrimitive(Byte.class));
+        assertFalse(MetaUtils.isPrimitive(Character.class));
+        assertFalse(MetaUtils.isPrimitive(Short.class));
+        assertFalse(MetaUtils.isPrimitive(Integer.class));
+        assertFalse(MetaUtils.isPrimitive(Long.class));
+        assertFalse(MetaUtils.isPrimitive(Float.class));
+        assertFalse(MetaUtils.isPrimitive(Double.class));
+        assertFalse(MetaUtils.isPrimitive(Void.class));
+        assertFalse(MetaUtils.isPrimitive(String.class));
+        assertFalse(MetaUtils.isPrimitive(Object.class));
+    }
+}

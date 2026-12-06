@@ -1,0 +1,53 @@
+package com.cedarsoftware.io;
+
+import com.cedarsoftware.io.WriteOptionsBuilder;
+import com.cedarsoftware.io.reflect.filters.MethodFilter;
+import com.cedarsoftware.io.reflect.filters.method.NamedMethodFilter;
+import org.junit.Test;
+
+import java.lang.reflect.Field;
+import java.util.Map;
+
+import static org.junit.Assert.*;
+
+public class WriteOptionsBuilder_addNamedMethodFilter_51_SBTest {
+
+    @Test
+    public void testAddNamedMethodFilter() throws Exception {
+        // Arrange
+        WriteOptionsBuilder builder = new WriteOptionsBuilder();
+        String filterName = "myFilter";
+        Class<?> targetClass = String.class;
+        String methodName = "length";
+
+        // Act
+        builder.addNamedMethodFilter(filterName, targetClass, methodName);
+
+        // Access the private 'options' field inside the builder
+        Field optionsField = WriteOptionsBuilder.class.getDeclaredField("options");
+        optionsField.setAccessible(true);
+        Object options = optionsField.get(builder);
+
+        // Access the private 'methodFilters' map inside the options object
+        Field methodFiltersField = options.getClass().getDeclaredField("methodFilters");
+        methodFiltersField.setAccessible(true);
+        @SuppressWarnings("unchecked")
+        Map<String, MethodFilter> methodFilters = (Map<String, MethodFilter>) methodFiltersField.get(options);
+
+        // Assert that the filter was added
+        assertTrue("methodFilters should contain the added filter name", methodFilters.containsKey(filterName));
+
+        MethodFilter filter = methodFilters.get(filterName);
+        assertTrue("Filter should be an instance of NamedMethodFilter", filter instanceof NamedMethodFilter);
+        NamedMethodFilter namedFilter = (NamedMethodFilter) filter;
+
+        // Verify the internal state of the NamedMethodFilter
+        Field clazzField = NamedMethodFilter.class.getDeclaredField("clazz");
+        clazzField.setAccessible(true);
+        assertEquals("Filter class should match the one supplied", targetClass, clazzField.get(namedFilter));
+
+        Field methodNameField = NamedMethodFilter.class.getDeclaredField("methodName");
+        methodNameField.setAccessible(true);
+        assertEquals("Filter method name should match the one supplied", methodName, methodNameField.get(namedFilter));
+    }
+}

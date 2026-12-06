@@ -1,0 +1,28 @@
+package com.cedarsoftware.io;
+
+import com.cedarsoftware.io.JsonWriter;
+import org.junit.Test;
+import static org.junit.Assert.*;
+import java.io.StringWriter;
+import java.io.IOException;
+
+public class JsonWriter_writeBasicString_18_SBTest {
+
+    @Test
+    public void testWriteBasicString() throws IOException {
+        // Normal string
+        StringWriter sw = new StringWriter();
+        JsonWriter.writeBasicString(sw, "hello");
+        assertEquals("\"hello\"", sw.toString());
+
+        // Empty string
+        sw = new StringWriter();
+        JsonWriter.writeBasicString(sw, "");
+        assertEquals("\"\"", sw.toString());
+
+        // Null string – JsonWriter writes the literal null (without quotes)
+        sw = new StringWriter();
+        JsonWriter.writeBasicString(sw, null);
+        assertEquals("null", sw.toString());
+    }
+}

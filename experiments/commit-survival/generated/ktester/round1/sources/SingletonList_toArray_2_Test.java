@@ -1,0 +1,89 @@
+package com.cedarsoftware.io.util;
+
+import org.junit.jupiter.api.*;
+import static org.junit.jupiter.api.Assertions.*;
+
+class SingletonList_toArray_2_Test {
+
+    @Test
+    void toArray_Uninitialized_NonEmptyArray_ShouldSetFirstElementToNull() {
+        // given: an empty SingletonList (element == UNINITIALIZED)
+        SingletonList<String> list = new SingletonList<>();
+        String[] supplied = new String[] { "keep", "unchanged" };
+        // when
+        String[] result = list.toArray(supplied);
+        // then
+        assertSame(supplied, result, "Returned array should be the same instance supplied");
+        assertNull(result[0], "First element must be null for an uninitialized list");
+        assertEquals("unchanged", result[1], "Elements beyond index 0 must remain untouched");
+    }
+
+    @Test
+    void toArray_Uninitialized_EmptyArray_ShouldReturnSameEmptyArray() {
+        // given: an empty SingletonList and a zero‑length array
+        SingletonList<String> list = new SingletonList<>();
+        String[] supplied = new String[0];
+        // when
+        String[] result = list.toArray(supplied);
+        // then
+        assertSame(supplied, result, "Returned array should be the same empty array supplied");
+        assertEquals(0, result.length, "Array length must remain zero");
+    }
+
+    @Test
+    void toArray_Initialized_ArrayLengthOne_ShouldPopulateAndReturnSameArray() {
+        // given: a list containing "hello" and an array of length 1
+        SingletonList<String> list = new SingletonList<>("hello");
+        String[] supplied = new String[1];
+        // when
+        String[] result = list.toArray(supplied);
+        // then
+        assertSame(supplied, result, "Returned array should be the same instance supplied");
+        assertEquals("hello", result[0], "First element must contain the stored value");
+    }
+
+    @Test
+    void toArray_Initialized_ArrayLengthTwo_ShouldPopulateFirstAndNullSecond() {
+        // given: a list containing "world" and an array of length 2
+        SingletonList<String> list = new SingletonList<>("world");
+        String[] supplied = new String[2];
+        supplied[1] = "original";
+        // when
+        String[] result = list.toArray(supplied);
+        // then
+        assertSame(supplied, result, "Returned array should be the same instance supplied");
+        assertEquals("world", result[0], "First element must contain the stored value");
+        assertNull(result[1], "Second element must be set to null");
+    }
+
+    @Test
+    void toArray_Initialized_ZeroLengthArray_ShouldCreateNewArray() {
+        // given: a list containing "singleton" and a zero‑length array
+        SingletonList<String> list = new SingletonList<>("singleton");
+        String[] supplied = new String[0];
+        // when
+        String[] result = list.toArray(supplied);
+        // then
+        assertNotSame(supplied, result, "A new array should be created when supplied array length is zero");
+        assertEquals(1, result.length, "New array must have length 1");
+        assertEquals("singleton", result[0], "New array's first element must contain the stored value");
+    }
+
+    @Test
+    void toArray_TypeMismatch_ShouldThrowClassCastException() {
+        // given: a list holding an Integer but a String[] is supplied
+        SingletonList<Integer> list = new SingletonList<>(42);
+        String[] supplied = new String[1];
+        // when / then
+        assertThrows(ClassCastException.class, () -> list.toArray(supplied), "A ClassCastException is expected when the generic types are incompatible");
+    }
+
+    @Test
+    void toArray_NullArrayArgument_ShouldThrowNullPointerException() {
+        // given: a non‑empty list and a null array argument
+        SingletonList<String> list = new SingletonList<>("elem");
+        String[] nullArray = null;
+        // when / then
+        assertThrows(NullPointerException.class, () -> list.toArray(nullArray), "Passing null as the array argument should result in NullPointerException");
+    }
+}

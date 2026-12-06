@@ -1,0 +1,66 @@
+package com.cedarsoftware.io;
+
+import com.cedarsoftware.io.WriteOptionsBuilder;
+import org.junit.Test;
+
+import java.lang.reflect.Field;
+import java.util.*;
+
+import static org.junit.Assert.*;
+
+public class WriteOptionsBuilder_addIncludedFields_41_SDTest {
+
+    // Simple POJO used only for the purpose of the test
+    private static class Sample {
+        public String a;
+        public int b;
+        private double c; // should be ignored because it's private, but we only test name handling
+    }
+
+    @Test
+    public void testAddIncludedFields() throws Exception {
+        // ------------------------------------------------------------
+        // 1. Prepare the map that will be passed to addIncludedFields(...)
+        // ------------------------------------------------------------
+        Map<Class<?>, Collection<String>> includeMap = new HashMap<>();
+        includeMap.put(Sample.class, Arrays.asList("a", "b"));
+
+        // ------------------------------------------------------------
+        // 2. Create a fresh builder and invoke the method under test
+        // ------------------------------------------------------------
+        WriteOptionsBuilder builder = new WriteOptionsBuilder();
+        builder.addIncludedFields(includeMap);
+
+        // ------------------------------------------------------------
+        // 3. Use reflection to locate the internal field that stores the
+        //    included‑field map.  The exact name is not part of the public API,
+        //    therefore we search for a Map whose name contains "included".
+        // ------------------------------------------------------------
+        Field internalMapField = null;
+        for (Field f : WriteOptionsBuilder.class.getDeclaredFields()) {
+            if (Map.class.isAssignableFrom(f.getType())
+                    && f.getName().toLowerCase().contains("included")) {
+                internalMapField = f;
+                break;
+            }
+        }
+        assertNotNull("Could not locate the internal included‑fields map in WriteOptionsBuilder", internalMapField);
+        internalMapField.setAccessible(true);
+
+        @SuppressWarnings("unchecked")
+        Map<Class<?>, Collection<String>> internalMap =
+                (Map<Class<?>, Collection<String>>) internalMapField.get(builder);
+
+        // ------------------------------------------------------------
+        // 4. Verify that the map now contains the entry we added.
+        // ------------------------------------------------------------
+        assertNotNull("Internal included‑fields map should not be null after addIncludedFields", internalMap);
+        assertTrue("Internal map should contain the Sample class as a key", internalMap.containsKey(Sample.class));
+
+        Collection<String> storedNames = internalMap.get(Sample.class);
+        assertNotNull("Stored collection for Sample should not be null", storedNames);
+        // The builder may store the collection as a mutable copy; we only care about content.
+        assertEquals("Stored collection should contain exactly the two field names we supplied",
+                new HashSet<>(Arrays.asList("a", "b")), new HashSet<>(storedNames));
+    }
+}

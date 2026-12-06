@@ -1,0 +1,39 @@
+package com.cedarsoftware.io;
+
+import com.cedarsoftware.io.WriteOptionsBuilder;
+import org.junit.Test;
+
+import java.lang.reflect.Field;
+import java.util.Set;
+
+import static org.junit.Assert.*;
+
+public class WriteOptionsBuilder_addNonReferenceableClass_46_STest {
+
+    // Simple dummy class used for testing
+    private static class Dummy {}
+
+    @Test
+    public void testAddNonReferenceableClass() throws Exception {
+        // Arrange
+        WriteOptionsBuilder builder = new WriteOptionsBuilder();
+        Class<?> clazz = Dummy.class;
+
+        // Act
+        WriteOptionsBuilder returned = builder.addNonReferenceableClass(clazz);
+
+        // Assert that the builder is returned (fluent API)
+        assertSame("addNonReferenceableClass should return the same builder instance", builder, returned);
+
+        // Use reflection to inspect the internal set that stores non‑referenceable classes
+        Field field = WriteOptionsBuilder.class.getDeclaredField("nonReferenceableClasses");
+        field.setAccessible(true);
+        @SuppressWarnings("unchecked")
+        Set<Class<?>> nonRefSet = (Set<Class<?>>) field.get(builder);
+
+        // Verify the internal collection was created and contains the added class
+        assertNotNull("The nonReferenceableClasses set should have been created", nonRefSet);
+        assertTrue("The set should contain the class added via addNonReferenceableClass",
+                nonRefSet.contains(clazz));
+    }
+}
