@@ -35,6 +35,7 @@ experiments/**
 !experiments/*/results/*.csv
 !experiments/*/results/*.md
 !experiments/*/results/final-summary.json
+!experiments/*/results/per-test-changed-lines.csv.gz
 !experiments/*/results/policy/
 !experiments/*/results/policy/*.md
 !experiments/*/results/policy/*.csv
